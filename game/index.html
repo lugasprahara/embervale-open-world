@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EMBERVALE — Lanterns of the Hollow Coast</title>
+<meta name="description" content="An open-world lantern-keeping game: roam the vale on foot, pony or rowboat, relight the coast lanterns, gather, craft and quest under a full day-night sky.">
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: radial-gradient(120% 120% at 50% 30%, #22382c 0%, #12211a 62%, #0a1611 100%);
+    display: flex; align-items: center; justify-content: center;
+    overflow: hidden;
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+  #game {
+    display: block;
+    border-radius: 10px;
+    box-shadow: 0 24px 70px rgba(0,0,0,0.6), 0 0 0 2px rgba(220,180,110,0.35);
+    background: #79a854;
+  }
+  #fallback {
+    color: #f2e7cd; max-width: 560px; padding: 24px; text-align: center; line-height: 1.55;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Embervale game canvas"></canvas>
+<noscript><div id="fallback">EMBERVALE needs JavaScript to light its lanterns. Please enable it and reload.</div></noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
